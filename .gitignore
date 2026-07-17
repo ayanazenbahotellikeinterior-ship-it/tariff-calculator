@@ -1,0 +1,20 @@
+# --- 機密データは絶対に公開しない（取引先・単価・税番等を含む）---
+*.pdf
+*.xls
+*.xlsx
+docs/粗利表用/
+data/
+secrets/
+
+# --- Python / 仮想環境 ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- ローカル設定・ログ ---
+.streamlit/
+*.log
+.claude/
+.DS_Store
+Thumbs.db
